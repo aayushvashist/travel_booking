@@ -1,0 +1,14 @@
+.city-card {
+    width: 150px;
+    background: #f8f9fa;
+    text-align: center;
+    transition: .2s;
+    cursor: pointer;
+}
+.city-card:hover {
+    transform: scale(1.05);
+    background: #e3e6ff;
+}
+.hero-section h1 {
+    text-shadow: 0 0 10px rgba(0,0,0,0.4);
+}

@@ -17,7 +17,7 @@
 
     <div class="collapse navbar-collapse" id="navBar">
       <ul class="navbar-nav ms-auto align-items-center">
-        <li class="nav-item"><a href="{{ route('hotels.index') }}" class="nav-link">Hotels</a></li>
+        <li class="nav-item"><a href="{{ route('hotels') }}" class="nav-link">Hotels</a></li>
         <li class="nav-item"><a href="#" class="nav-link">Flights</a></li>
         <li class="nav-item"><a href="#" class="nav-link">Buses</a></li>
         <li class="nav-item"><a href="#" class="nav-link">Cabs</a></li>

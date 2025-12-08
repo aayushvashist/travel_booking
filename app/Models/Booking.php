@@ -17,4 +17,15 @@ class Booking extends Model
         'status',
         'payment_id'
     ];
+
+     public function user()
+    {
+        return $this->belongsTo(\App\Models\User::class);
+    }
+
+    // convenience relation if item is hotel
+    public function hotel()
+    {
+        return $this->belongsTo(\App\Models\Hotel::class, 'item_id');
+    }
 }
